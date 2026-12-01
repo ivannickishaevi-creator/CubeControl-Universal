@@ -4,7 +4,7 @@ Android-приложение для управления своими Minecraft-
 
 ## Скачать
 
-[CubeControl Universal 2.0 beta 5](releases/CubeControl-Universal-2.0-beta5.apk)
+[Скачать CubeControl Universal 2.0 beta 5](https://raw.githubusercontent.com/ivannickishaevi-creator/CubeControl-Universal/main/releases/CubeControl-Universal-2.0-beta5.apk)
 
 Beta 5 — первая версия со встроенной проверкой обновлений. Её нужно установить
 вручную один раз. Следующие версии можно будет скачать в самом приложении.
