@@ -1,7 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "2.0-beta6",
-  "apkUrl": "https://raw.githubusercontent.com/ivannickishaevi-creator/CubeControl-Universal/main/releases/CubeControl-Universal-2.0-beta6-final.apk",
-  "sha256": "0cf251f58f086c4be896e20503f5802a1bb7516c9575757844abd6a87a77fdd5",
-  "notes": "Полностью новый дизайн и иконка. Добавлены вкладки, графики нагрузки, автообновление, управление игроками и миром, история команд и уведомления."
+  "versionCode": 7,
+  "versionName": "2.0-beta7",
+  "apkUrl": "https://raw.githubusercontent.com/ivannickishaevi-creator/CubeControl-Universal/main/releases/CubeControl-Universal-2.0-beta7-final.apk",
+  "sha256": "54f1589034df329b8cdf6d921ee7e9259546f089c8ce9cd890fef4faea8226d1",
+  "notes": "Исправлен обновлятор: автоматическая проверка при запуске, заметное предложение скачать новую версию и защита от устаревшего сетевого кэша."
 }
+
