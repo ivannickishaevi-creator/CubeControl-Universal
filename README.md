@@ -4,7 +4,7 @@ Android-приложение для управления своими Minecraft-
 
 ## Скачать
 
-[Скачать CubeControl Universal 2.0 beta 6](https://raw.githubusercontent.com/ivannickishaevi-creator/CubeControl-Universal/main/releases/CubeControl-Universal-2.0-beta6.apk)
+[Скачать CubeControl Universal 2.0 beta 6](https://raw.githubusercontent.com/ivannickishaevi-creator/CubeControl-Universal/main/releases/CubeControl-Universal-2.0-beta6-final.apk)
 
 Beta 6 получила полностью новый дизайн, новую иконку, пять разделов,
 расширенное управление игроками и миром, графики, историю команд и уведомления.
