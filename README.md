@@ -4,7 +4,7 @@ Android-приложение для управления своими Minecraft-
 
 ## Скачать
 
-[Скачать CubeControl Universal 2.0 beta 7](https://raw.githubusercontent.com/ivannickishaevi-creator/CubeControl-Universal/main/releases/CubeControl-Universal-2.0-beta7-final.apk)
+[Скачать CubeControl Universal 2.0 beta 8](https://raw.githubusercontent.com/ivannickishaevi-creator/CubeControl-Universal/main/releases/CubeControl-Universal-2.0-beta8-final.apk)
 
 Beta 6 получила полностью новый дизайн, новую иконку, пять разделов,
 расширенное управление игроками и миром, графики, историю команд и уведомления.
@@ -13,6 +13,8 @@ Beta 6 получила полностью новый дизайн, новую �
 Beta 7 автоматически проверяет обновления при запуске и не использует
 закэшированную копию файла версии. В beta 5 нужно один раз вручную нажать
 «Проверить» в разделе обновлений.
+
+Beta 8 исправляет пустой экран beta 7, вызванный неверным CSP-хешем скрипта.
 
 ## Безопасность обновлений
 
@@ -28,8 +30,8 @@ Beta 7 автоматически проверяет обновления при
 
 ## Версия
 
-- Версия: `2.0-beta7`
-- versionCode: `7`
+- Версия: `2.0-beta8`
+- versionCode: `8`
 - Минимальная версия Android: 7.0
-- SHA-256: `54F1589034DF329B8CDF6D921EE7E9259546F089C8CE9CD890FEF4FAEA8226D1`
+- SHA-256: `51924BDFD64D44899E638326ACC80F9D8C207B185840DD17B5F0B484F2ED0C48`
 
