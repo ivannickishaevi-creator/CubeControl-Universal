@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "2.0-beta9",
-  "apkUrl": "https://raw.githubusercontent.com/ivannickishaevi-creator/CubeControl-Universal/main/releases/CubeControl-Universal-2.0-beta9-final.apk",
-  "sha256": "56dec858b235ebe7e00a926cfd6b437119a3f96d916262e729cf4f24283bd612",
-  "notes": "Добавлено пользовательское соглашение с обязательным принятием при первом запуске и повторным просмотром из настроек."
+  "versionCode": 10,
+  "versionName": "2.0-beta10",
+  "apkUrl": "https://raw.githubusercontent.com/ivannickishaevi-creator/CubeControl-Universal/main/releases/CubeControl-Universal-2.0-beta10-final.apk",
+  "sha256": "f70e0bfe31e2f9bbdcfa21d09e7e14b97ddb5b282450b4e14034a8d5499e9abb",
+  "notes": "Исправлены кнопки Рестарт, Стоп и другие действия, которым требуется подтверждение пользователя."
 }
 
