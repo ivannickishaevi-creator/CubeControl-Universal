@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "2.0-beta8",
-  "apkUrl": "https://raw.githubusercontent.com/ivannickishaevi-creator/CubeControl-Universal/main/releases/CubeControl-Universal-2.0-beta8-final.apk",
-  "sha256": "51924bdfd64d44899e638326acc80f9d8c207b185840dd17b5f0b484f2ed0c48",
-  "notes": "Исправлен пустой экран beta 7. Автоматическая проверка обновлений и новый интерфейс снова запускаются корректно."
+  "versionCode": 9,
+  "versionName": "2.0-beta9",
+  "apkUrl": "https://raw.githubusercontent.com/ivannickishaevi-creator/CubeControl-Universal/main/releases/CubeControl-Universal-2.0-beta9-final.apk",
+  "sha256": "56dec858b235ebe7e00a926cfd6b437119a3f96d916262e729cf4f24283bd612",
+  "notes": "Добавлено пользовательское соглашение с обязательным принятием при первом запуске и повторным просмотром из настроек."
 }
 
